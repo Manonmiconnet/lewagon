@@ -1,0 +1,15 @@
+.btn-primary {
+  background-color: #4A4AFF;
+  padding: 12px 20px;
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background-color: #EAEAEA;
+  padding: 12px 20px;
+  border-radius: 4px;
+  color: #333;
+  text-decoration: none;
+}
